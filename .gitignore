@@ -1,0 +1,28 @@
+# ======================
+# IDE
+# ======================
+.idea/
+.vscode/
+
+# ======================
+# Backend (Spring Boot)
+# ======================
+backend/target/
+target/
+
+# ======================
+# Frontend (React / Vite)
+# ======================
+frontend/node_modules/
+node_modules/
+
+# ======================
+# Environment
+# ======================
+.env
+
+# ======================
+# Media / Uploads
+# ======================
+videos/
+*.mp4
